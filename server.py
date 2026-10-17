@@ -2,8 +2,8 @@
 "
 "  AUTHOR: Glenn Prialde
 "  DATE: 8/31/2025
-"  EMAIL: gprialde.gp@gmail.com
-"  WEBSITE: https://solverecaptchas.com
+"  EMAIL: admin@captchas.io
+"  WEBSITE: https://captchas.io
 "
 """
 
