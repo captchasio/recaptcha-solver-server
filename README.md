@@ -35,8 +35,8 @@ A playwright and patchright with asyncio and Quart reCaptcha solver.
 ### ❓ Looking for a Cheap or Custom CAPTCHA Solution?
 - Need cheap captcha solution as low as 0.2$ per 1k or $22 per month subscription? Visit the sites below:
 
-  <a href="https://freecaptchabypass.com">
-    Free CAPTCHA Bypass
+  <a href="https://captchas.online">
+    Captchas.Online
   </a>
 
   AND
