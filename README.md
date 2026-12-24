@@ -26,10 +26,7 @@ A playwright and patchright with asyncio and Quart reCaptcha solver.
 
 ### 🎁 Donation
 
-- **USDT (TRC20)**: ``TUAvVcsrxeA6mBnP36kg3QkXiKNggTsD6n``
-- **BTC**: ``bc1qvr0nxg4f9a73grnajh86thlwnrnpt9puq8e0rf``
-- **LTC**: ``ltc1qrqjzxujf0rmhcmxc2xzeuc0qk3qve4fgx54tr4``
-
+- **USDT (TRC20)**: ``TUAvVcsrxeA6mBnP36kg3QkXiKNggTsD6n``  
 ---
 
 ### ❓ Looking for a Cheap or Custom CAPTCHA Solution?
